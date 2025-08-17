@@ -122,7 +122,7 @@ DELIMITER ;
 SELECT GetTotalSpent(2) AS Total_Spent_By_Customer;
 ```
 
-📷 *Result Screenshot:*
+
 ![GetTotalSpent result](https://github.com/user-attachments/assets/8c54eab6-4156-4644-a8e2-ff9024b1ba27)
 
 ---
@@ -150,7 +150,7 @@ DELIMITER ;
 SELECT IsPuneCustomer(1) AS Pune_Customer;
 ```
 
-📷 *Result Screenshot:*
+
 ![IsPuneCustomer result](https://github.com/user-attachments/assets/888ccdff-926f-4a73-9fb6-48d3f97d0bb8)
 
 ---
